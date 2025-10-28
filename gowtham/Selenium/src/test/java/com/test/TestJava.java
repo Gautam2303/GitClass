@@ -14,5 +14,14 @@ public class TestJava {
 		System.out.println("Cucumber");
 
 	}
+	private void appium() {
+		System.out.println("Appium");
+
+	}
+	
+private void testNG() {
+	System.out.println("TestNG");
+
+}
 
 }
